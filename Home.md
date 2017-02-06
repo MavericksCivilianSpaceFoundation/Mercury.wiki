@@ -2,6 +2,10 @@ Welcome to the Mercury Reference Design wiki!
 
 ![Mercury Reference Design Launch](https://www.flickr.com/photos/rocketmavericks/2711577861/in/dateposted-public/)
 
+#License
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">Mavericks Civilian Space Foundation Mercury Sounding Rocket Reference Design</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="www.rocketmavericks.com" property="cc:attributionName" rel="cc:attributionURL">Mavericks Civilian Space Foundation</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="https://github.com/MavericksCivilianSpaceFoundation/Mercury/" rel="dct:source">https://github.com/MavericksCivilianSpaceFoundation/Mercury/</a>.<br />Permissions beyond the scope of this license may be available at <a xmlns:cc="http://creativecommons.org/ns#" href="www.rocketmavericks.com" rel="cc:morePermissions">www.rocketmavericks.com</a>.
+
 # ITAR Compliance
 Currently, we are still awaiting ITAR release approval from the State Department on the Mercury Reference design files.
 We will make an announcement on Twitter and the Mavericks website when the designs are approved for distribution.
