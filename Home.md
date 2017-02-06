@@ -1,6 +1,6 @@
 Welcome to the Mercury Reference Design wiki!
 
-![Mercury Reference Design Launch](https://www.rocketmavericks.com/uploads/referencedesigns/2711577861_f433c0aed7_z.jpg)
+![Mercury Reference Design Launch](https://www.rocketmavericks.com/wp-content/uploads/referencedesigns/2711577861_f433c0aed7_z.jpg)
 
 #License
 
