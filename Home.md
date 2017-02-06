@@ -18,16 +18,3 @@ These designs are for educational usage, per the terms of their creation with So
 More information regarding ITAR and your responsibilities can be found here:
 
 https://www.pmddtc.state.gov/regulations_laws/itar.html
-
-# SolidWorks E-drawing Viewer
-Current reference design parts, drawings and assemblies are all generated using SolidWorks. You can download a viewer
-here if you do not currently have a SolidWorks License:
-
-https://www.solidworks.com/sw/support/eDrawings/e2_register.htm
-
-# Mavericks SolidWorks Reference Design Plug-in
-
-You can also download the Mavericks Reference Design Plug-in when it is released from Mavericks Website:
-
-https://www.rocketmavericks.com
-
