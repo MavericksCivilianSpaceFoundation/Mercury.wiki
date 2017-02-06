@@ -1,5 +1,7 @@
 Welcome to the Mercury Reference Design wiki!
 
+![Mercury Reference Design Launch](https://www.flickr.com/photos/rocketmavericks/2711577861/in/dateposted-public/)
+
 # ITAR Compliance
 Currently, we are still awaiting ITAR release approval from the State Department on the Mercury Reference design files.
 We will make an announcement on Twitter and the Mavericks website when the designs are approved for distribution.
