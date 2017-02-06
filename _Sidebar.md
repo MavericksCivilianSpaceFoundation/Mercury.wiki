@@ -1,3 +1,7 @@
 * [Learn To Build](www.rocketpedia.org)
 * [Get Certified](www.tripoli.org/Certification)
-* [Support Mavericks](www.rocketmavericks.com)
+* [Support Mavericks](www.rocketmavericks.com/support)
+* [Get SolidWorks](www.solidworks.com)
+* [Get E-drawing Viewer](https://www.solidworks.com/sw/support/eDrawings/e2_register.htm)
+* [Get Mavericks SolidWorks Plug-in](https://www.rocketmavericks.com/plug-in)
+* [Join Us!!!](https://www.rocketmavericks.com/research)
